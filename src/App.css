@@ -1,0 +1,90 @@
+.App {
+  text-align: center;
+  background-color: #A9C46C;
+  min-height: 100vh;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #5D8736;
+  min-height: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.nav-bar {
+  margin-top: 20px;
+}
+
+.nav-button {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 8px;
+  background-color: #809D3C;   
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.nav-button:hover {
+  background-color: darkolivegreen;   
+}
+
+.nav-button:active {
+  background-color: #155d27;
+}
+
+.submit-buttons{
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 8px;
+  background-color: #f4f7c3;   
+  color: #A9C46C;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.product_img{
+  object-fit: contain;
+  width: 100%;
+  height: 200px;
+}
+
+.myfooter{
+  background-color: #5D8736;
+}
+
+.custom-carousel{
+  width: 100%;
+}
