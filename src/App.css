@@ -46,8 +46,7 @@
 .nav-button {
   display: inline-block;
   padding: 12px 20px;
-  margin: 8px;
-  background-color: #809D3C;   
+  margin: 8px;   
   color: white;
   text-decoration: none;
   border-radius: 8px;
@@ -87,4 +86,9 @@
 
 .custom-carousel{
   width: 100%;
+}
+
+.nav{
+  background-color: #809D3C;
+  height: 70px;
 }

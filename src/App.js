@@ -18,12 +18,29 @@ function App() {
             <h1 className='heading1'>EcoVibe World</h1> <br /><br />
           </div>
 
-          <nav className='nav-bar'>
-            <Link to ="/signup" className='nav-button'>Signup</Link>
-            <Link to ="/signin" className='nav-button'>Signin</Link>
-            <Link to ="/addproduct" className='nav-button'>Add Product</Link>
-            <Link to ="/" className='nav-button'>Products</Link>
-          </nav>
+          <section class="row">
+            <div class="col-md-12">
+                <nav className="navbar navbar-expand-md navbar-light nav">
+                    <a href="#" class="navbar-brand">
+                        <img src="images/Logo.jng" alt="" width="50px" height="50px" class="container-fluid"/>
+                    </a>
+                    {/* <-- collapsable button --> */}
+                     <button class="navbar-toggler" data-bs-target="#navbarcollapse" data-bs-toggle="collapse">
+                        <span class="navbar-toggler-icon"></span>
+                     </button>
+                      <div class="collapse navbar-collapse" id="navbarcollapse">.
+                        <div class="navbar-nav">
+                            <nav className='nav-bar'>
+                              <Link to ="/" className='nav-button'>Products</Link>
+                              <Link to ="/addproduct" className='nav-button'>Add Product</Link>
+                              <Link to ="/signup" className='nav-button'>Accounts</Link>
+                                 
+                            </nav>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </section>   
 
           <Routes>
             <Route path='/signup' element = {<Signup/>}/>
