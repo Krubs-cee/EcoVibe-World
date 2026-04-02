@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react'
-import image from '../logo.svg'
 import { useLocation } from 'react-router-dom'
 import axios from 'axios';
 
@@ -22,7 +21,7 @@ const Mpesapayment = () => {
     try {
       //retrieving user and product details for submission
       const formData = new FormData()
-      formData.append("phone")
+      formData.append("phone",phone)
       formData.append("amount", product.product_cost)
 
       // adding base url for mpesa request
@@ -35,9 +34,9 @@ const Mpesapayment = () => {
     }
   }
 
-  useEffect(()=>{
-    console.log(product)
-  },[])
+  useEffect(() => {
+  console.log(product)
+}, [product])
 
   return (
      <div className='row justify-content-center p-2'>

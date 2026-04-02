@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react'
-import image from '../logo.svg'
 import axios from 'axios'
 import { useNavigate } from 'react-router-dom'
 import Footer from './Footer'
@@ -68,7 +67,7 @@ const Products = () => {
 
       </div>
       ))}
-      <marquee direction="right" scrollamount="5">
+      {/* <marquee direction="right" scrollamount="5">
         <img src="images/toshiba.jpg" width="100" height="70" alt="" />
         <img src="images/safaricom.jpg" width="100" height="70" alt="" />
         <img src="images/pepsi.jpg" width="100" height="70" alt="" />
@@ -82,7 +81,7 @@ const Products = () => {
         <img src="images/absa.jpg" width="100" height="70" alt="" />
         <img src="images/kenyawildlifeservices.jpg" width="100" height="70" alt="" />
         <img src="images/kenyawildlifeservices2.jpg" width="100" height="70" alt="" />
-      </marquee>
+      </marquee> */}
       <Footer/>
     </div>
   )

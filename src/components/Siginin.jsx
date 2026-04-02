@@ -49,7 +49,7 @@ const Siginin = () => {
 
   return (
     <div className='row justify-content-center mb-5'>
-      <div className='col-md-6 card bg-transparent text-info border-light m-2 p-4'>
+      <div className='col-md-6 card bg-transparent text-info border-light m-2 p-4 card-custom'>
         <h1 className='heading1'>Signin</h1>
 
         {loading} <br />

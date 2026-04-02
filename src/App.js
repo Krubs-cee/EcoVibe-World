@@ -21,8 +21,8 @@ function App() {
           <section class="row">
             <div class="col-md-12">
                 <nav className="navbar navbar-expand-md navbar-light nav">
-                    <a href="#" class="navbar-brand">
-                        <img src="images/logo.jpg" alt="" width="50px" height="50px" class="container-fluid"/>
+                    <a href="/" className="navbar-brand">
+                      <img src="images/logo.jpg" alt="Logo" width="50" height="50" />
                     </a>
                     {/* <-- collapsable button --> */}
                      <button class="navbar-toggler" data-bs-target="#navbarcollapse" data-bs-toggle="collapse">

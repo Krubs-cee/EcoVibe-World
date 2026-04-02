@@ -51,7 +51,7 @@ const Addproduct = () => {
       {success}
       {loading}
       <h4>Add your own products products here</h4>
-      <div className='col-md-6 card bg-transparent text-info border-light m-2 p-4'>
+      <div className='col-md-6 card bg-transparent text-info border-light m-2 p-4 card-custom'>
         
         <h3 className='heading1'>Uploading products</h3>
         {/* Add products form */}
