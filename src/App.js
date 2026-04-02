@@ -22,7 +22,7 @@ function App() {
             <div class="col-md-12">
                 <nav className="navbar navbar-expand-md navbar-light nav">
                     <a href="#" class="navbar-brand">
-                        <img src="images/Logo.jng" alt="" width="50px" height="50px" class="container-fluid"/>
+                        <img src="images/logo.jpg" alt="" width="50px" height="50px" class="container-fluid"/>
                     </a>
                     {/* <-- collapsable button --> */}
                      <button class="navbar-toggler" data-bs-target="#navbarcollapse" data-bs-toggle="collapse">

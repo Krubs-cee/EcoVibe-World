@@ -92,3 +92,60 @@
   background-color: #809D3C;
   height: 70px;
 }
+
+.custom-card {
+  font-family: "Poppins", sans-serif;
+  font-style: italic;
+  color: #155d27;
+}
+
+.custom-card h5 {
+  color: #5D8736;
+  font-style: italic;
+  font-family: "Georgia", serif;
+}
+
+.custom-card p {
+  color: black;
+  font-style: italic;
+}
+
+.custom-card b {
+  color: darkolivegreen;
+  font-style: italic;
+}
+
+.card-custom {
+  padding: 15px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #333;
+  font-style: italic;
+  font-family: "Georgia", serif;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* 🔥 Hover effects */
+.card-custom:hover {
+  transform: translateY(-8px) scale(1.02); /* lift + slight zoom */
+  background: #f9f9f9;                    /* subtle color change */
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+  color: #000;                           /* text becomes darker */
+}
+
+/* ✨ Optional: change title color on hover */
+.card-custom:hover h5 {
+  color: #155d27;
+}
+
+/* ✨ Button animation */
+.card-custom button {
+  transition: 0.3s;
+}
+
+.card-custom button:hover {
+  transform: scale(1.1);
+}
